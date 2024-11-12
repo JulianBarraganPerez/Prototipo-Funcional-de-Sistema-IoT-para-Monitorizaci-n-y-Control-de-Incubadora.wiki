@@ -4,4 +4,4 @@
 ### 3. Configuración experimental, resultados y análisis.
 ### 4. Autoevaluación del protocolo de pruebas.
 ### 5. Conclusiones, retos, trabajo futuro y referencias.
-### 6. Anexos: Código fuente, esquemáticos y video demostrativo.
+### 6. Anexos: Código fuente.
